@@ -1,0 +1,25 @@
+name: Build und Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Xcode-Version
+        run: xcodebuild -version
+      - name: Tests für RackplanerKit
+        run: swift test --package-path RackplanerKit
+      - name: XcodeGen installieren
+        run: brew install xcodegen
+      - name: Xcode-Projekt erzeugen
+        run: xcodegen generate
+      - name: App bauen
+        run: >
+          xcodebuild -project Rackplaner.xcodeproj -scheme Rackplaner
+          -configuration Debug -destination 'platform=macOS'
+          CODE_SIGNING_ALLOWED=NO build

@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Generisch",
+  "devices": [
+    { "id": "generic.blank-1u", "manufacturer": "Generisch", "model": "Blindplatte 1 HE", "category": "accessory", "heightUnits": 1, "depthMM": 2, "frontColor": "#48484A", "verified": true },
+    { "id": "generic.blank-2u", "manufacturer": "Generisch", "model": "Blindplatte 2 HE", "category": "accessory", "heightUnits": 2, "depthMM": 2, "frontColor": "#48484A", "verified": true },
+    { "id": "generic.vent-1u", "manufacturer": "Generisch", "model": "Lüftungsblende 1 HE", "category": "accessory", "heightUnits": 1, "depthMM": 2, "frontColor": "#48484A", "verified": true },
+    { "id": "generic.shelf-1u", "manufacturer": "Generisch", "model": "Fachboden 1 HE", "category": "accessory", "heightUnits": 1, "frontColor": "#636366", "verified": true },
+    { "id": "generic.drawer-2u", "manufacturer": "Generisch", "model": "Schublade 2 HE", "category": "accessory", "heightUnits": 2, "frontColor": "#3A3A3C", "verified": true },
+    { "id": "generic.drawer-3u", "manufacturer": "Generisch", "model": "Schublade 3 HE", "category": "accessory", "heightUnits": 3, "frontColor": "#3A3A3C", "verified": true },
+    {
+      "id": "generic.powerstrip-1u",
+      "manufacturer": "Generisch",
+      "model": "Steckdosenleiste 8-fach 1 HE",
+      "category": "power",
+      "heightUnits": 1,
+      "rearConnectors": [ { "type": "Schuko", "label": "Ausgang", "count": 8 } ],
+      "frontColor": "#1C1C1E",
+      "verified": true
+    },
+    {
+      "id": "generic.patch-xlr-16",
+      "manufacturer": "Generisch",
+      "model": "Patchfeld 16x XLR 1 HE",
+      "category": "audio",
+      "heightUnits": 1,
+      "rearConnectors": [ { "type": "XLR", "label": "Patch", "count": 16 } ],
+      "frontColor": "#1C1C1E",
+      "verified": true
+    },
+    {
+      "id": "generic.patch-rj45-24",
+      "manufacturer": "Generisch",
+      "model": "Patchfeld 24x RJ45 1 HE",
+      "category": "network",
+      "heightUnits": 1,
+      "rearConnectors": [ { "type": "RJ45", "label": "Patch", "count": 24 } ],
+      "frontColor": "#1C1C1E",
+      "verified": true
+    }
+  ]
+}
