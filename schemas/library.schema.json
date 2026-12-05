@@ -3,43 +3,126 @@
   "$id": "https://github.com/daave333/rackplaner/schemas/library.schema.json",
   "title": "Rackplaner Gerätebibliothek (eine Datei pro Hersteller)",
   "type": "object",
-  "required": ["formatVersion", "manufacturer", "devices"],
+  "required": [
+    "formatVersion",
+    "manufacturer",
+    "devices"
+  ],
   "additionalProperties": false,
   "properties": {
-    "formatVersion": { "const": 1 },
-    "manufacturer": { "type": "string", "minLength": 1 },
-    "devices": { "type": "array", "items": { "$ref": "#/$defs/device" } }
+    "formatVersion": {
+      "const": 1
+    },
+    "manufacturer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "devices": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/device"
+      }
+    }
   },
   "$defs": {
     "device": {
       "type": "object",
-      "required": ["id", "manufacturer", "model", "category", "heightUnits"],
+      "required": [
+        "id",
+        "manufacturer",
+        "model",
+        "category",
+        "heightUnits"
+      ],
       "additionalProperties": false,
       "properties": {
-        "id": { "type": "string", "pattern": "^[a-z0-9-]+\\.[a-z0-9.-]+$" },
-        "manufacturer": { "type": "string", "minLength": 1 },
-        "model": { "type": "string", "minLength": 1 },
-        "category": { "enum": ["audio", "light", "video", "network", "power", "accessory"] },
-        "heightUnits": { "type": "integer", "minimum": 1, "maximum": 50 },
-        "width": { "enum": ["full", "half", "third"], "default": "full" },
-        "depthMM": { "type": "integer", "minimum": 0 },
-        "weightKG": { "type": "number", "minimum": 0 },
-        "powerW": { "type": "integer", "minimum": 0 },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+\\.[a-z0-9.-]+$"
+        },
+        "manufacturer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "audio",
+            "light",
+            "video",
+            "network",
+            "power",
+            "accessory"
+          ]
+        },
+        "heightUnits": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "width": {
+          "enum": [
+            "full",
+            "half",
+            "third"
+          ],
+          "default": "full"
+        },
+        "depthMM": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "weightKG": {
+          "type": "number",
+          "minimum": 0
+        },
+        "powerW": {
+          "type": "integer",
+          "minimum": 0
+        },
         "rearConnectors": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["type", "count"],
+            "required": [
+              "type",
+              "count"
+            ],
             "additionalProperties": false,
             "properties": {
-              "type": { "type": "string" },
-              "label": { "type": "string" },
-              "count": { "type": "integer", "minimum": 1 }
+              "type": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1
+              }
             }
           }
         },
-        "frontColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
-        "verified": { "type": "boolean", "default": false }
+        "frontColor": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "verified": {
+          "type": "boolean",
+          "default": false,
+          "description": "true, wenn HE, Maße und Gewicht mit Herstellerangaben abgeglichen sind"
+        },
+        "source": {
+          "type": "string",
+          "description": "Quelle der Daten, z. B. URL des Datenblatts"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Hinweise zu den Daten, z. B. was noch zu prüfen ist"
+        }
       }
     }
   }

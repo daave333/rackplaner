@@ -19,6 +19,26 @@ public enum DeviceCategory: String, Codable, CaseIterable, Sendable {
 /// Breite im 19"-Rack.
 public enum RackWidth: String, Codable, CaseIterable, Sendable {
     case full, half, third
+
+    /// Anzahl der Geräte dieser Breite, die nebeneinander in eine Höheneinheit passen.
+    public var slotsPerUnit: Int {
+        switch self {
+        case .full: return 1
+        case .half: return 2
+        case .third: return 3
+        }
+    }
+
+    /// Belegte Breite in Sechsteln der Rackbreite (6 = volle Breite).
+    var sixths: Int { 6 / slotsPerUnit }
+
+    public var displayName: String {
+        switch self {
+        case .full: return "19 Zoll"
+        case .half: return "Halbe Breite"
+        case .third: return "Drittel-Breite"
+        }
+    }
 }
 
 /// Ein Anschluss (oder eine Gruppe gleicher Anschlüsse) auf der Geräterückseite.
@@ -53,6 +73,10 @@ public struct DeviceSpec: Codable, Hashable, Identifiable, Sendable {
     public var frontColor: String?
     /// true, wenn die Werte mit dem Datenblatt des Herstellers abgeglichen sind.
     public var verified: Bool
+    /// Herkunft der Daten, z. B. URL des Datenblatts.
+    public var source: String?
+    /// Hinweise zu den Daten, z. B. was noch zu prüfen ist.
+    public var notes: String?
 
     public init(
         id: String,
@@ -66,7 +90,9 @@ public struct DeviceSpec: Codable, Hashable, Identifiable, Sendable {
         powerW: Int? = nil,
         rearConnectors: [Connector] = [],
         frontColor: String? = nil,
-        verified: Bool = false
+        verified: Bool = false,
+        source: String? = nil,
+        notes: String? = nil
     ) {
         self.id = id
         self.manufacturer = manufacturer
@@ -80,11 +106,13 @@ public struct DeviceSpec: Codable, Hashable, Identifiable, Sendable {
         self.rearConnectors = rearConnectors
         self.frontColor = frontColor
         self.verified = verified
+        self.source = source
+        self.notes = notes
     }
 
     private enum CodingKeys: String, CodingKey {
         case id, manufacturer, model, category, heightUnits, width, depthMM
-        case weightKG, powerW, rearConnectors, frontColor, verified
+        case weightKG, powerW, rearConnectors, frontColor, verified, source, notes
     }
 
     public init(from decoder: Decoder) throws {
@@ -101,6 +129,8 @@ public struct DeviceSpec: Codable, Hashable, Identifiable, Sendable {
         rearConnectors = try c.decodeIfPresent([Connector].self, forKey: .rearConnectors) ?? []
         frontColor = try c.decodeIfPresent(String.self, forKey: .frontColor)
         verified = try c.decodeIfPresent(Bool.self, forKey: .verified) ?? false
+        source = try c.decodeIfPresent(String.self, forKey: .source)
+        notes = try c.decodeIfPresent(String.self, forKey: .notes)
     }
 
     public var displayName: String { "\(manufacturer) \(model)" }

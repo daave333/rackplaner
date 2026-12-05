@@ -9,12 +9,82 @@
       "category": "audio",
       "heightUnits": 1,
       "width": "half",
+      "depthMM": 171,
+      "weightKG": 0.913,
+      "powerW": 9,
       "rearConnectors": [
-        { "type": "XLR", "label": "Audio Out", "count": 1 },
-        { "type": "BNC", "label": "Antenne", "count": 2 },
-        { "type": "RJ45", "label": "Netzwerk", "count": 1 }
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 15 V",
+          "count": 1
+        }
       ],
-      "frontColor": "#1C1C1E"
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://pubs.shure.com/view/guide/ULXD/es-ES.pdf",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt."
+    },
+    {
+      "id": "shure.ulxd4d",
+      "manufacturer": "Shure",
+      "model": "ULXD4D",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 274,
+      "weightKG": 3.36,
+      "powerW": 26,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "RF Cascade",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Dante / Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://www.adorama.com/col/productManuals/SHULXD4Q.pdf",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt. Max. 0,26 A."
     },
     {
       "id": "shure.ulxd4q",
@@ -23,28 +93,500 @@
       "category": "audio",
       "heightUnits": 1,
       "width": "full",
+      "depthMM": 274,
+      "weightKG": 3.45,
+      "powerW": 32,
       "rearConnectors": [
-        { "type": "XLR", "label": "Audio Out", "count": 4 },
-        { "type": "BNC", "label": "Antenne", "count": 2 },
-        { "type": "RJ45", "label": "Dante / Netzwerk", "count": 2 },
-        { "type": "IEC", "label": "Netz", "count": 1 }
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 4
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "RF Cascade",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Dante / Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
       ],
-      "frontColor": "#1C1C1E"
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://www.adorama.com/col/productManuals/SHULXD4Q.pdf",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt. Max. 0,32 A."
+    },
+    {
+      "id": "shure.ad4d",
+      "manufacturer": "Shure",
+      "model": "Axient Digital AD4D",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 333,
+      "weightKG": 4.6,
+      "powerW": 23,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 2
+        },
+        {
+          "type": "XLR",
+          "label": "AES3",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "RF Cascade",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Dante / Control",
+          "count": 4
+        },
+        {
+          "type": "IEC",
+          "label": "Netz (verriegelbar)",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz Thru",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://azur.novelty.fr/download/materiel_fiches_techniques/shure_ad4d_ft.pdf"
     },
     {
       "id": "shure.ad4q",
       "manufacturer": "Shure",
-      "model": "AD4Q",
+      "model": "Axient Digital AD4Q",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 333,
+      "weightKG": 4.8,
+      "powerW": 31,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 4
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 4
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "RF Cascade",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Dante / Control",
+          "count": 4
+        },
+        {
+          "type": "IEC",
+          "label": "Netz (verriegelbar)",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz Thru",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://www.adorama.com/col/productManuals/SHAD4QUSA.pdf"
+    },
+    {
+      "id": "shure.ad600",
+      "manufacturer": "Shure",
+      "model": "Axient Digital AD600 Spectrum Manager",
       "category": "audio",
       "heightUnits": 1,
       "width": "full",
       "rearConnectors": [
-        { "type": "XLR", "label": "Audio Out", "count": 4 },
-        { "type": "BNC", "label": "Antenne", "count": 2 },
-        { "type": "RJ45", "label": "Dante / Netzwerk", "count": 2 },
-        { "type": "IEC", "label": "Netz", "count": 1 }
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
       ],
-      "frontColor": "#1C1C1E"
+      "frontColor": "#1C1C1E",
+      "verified": false,
+      "notes": "Werte noch nicht mit dem Datenblatt abgeglichen."
+    },
+    {
+      "id": "shure.axt400",
+      "manufacturer": "Shure",
+      "model": "Axient AXT400",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 366,
+      "weightKG": 5.5,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 2
+        },
+        {
+          "type": "XLR",
+          "label": "AES3",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "RF Cascade",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz Thru",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://manualmachine.com/shure/axt400/6494850-specification-sheet",
+      "notes": "Datenblatt nennt 1,1 A bei 120 V inkl. Netz-Durchschleifung, daher keine Leistung eingetragen."
+    },
+    {
+      "id": "shure.axt600",
+      "manufacturer": "Shure",
+      "model": "Axient AXT600 Spectrum Manager",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "rearConnectors": [
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": false,
+      "notes": "Werte noch nicht mit dem Datenblatt abgeglichen."
+    },
+    {
+      "id": "shure.qlxd4",
+      "manufacturer": "Shure",
+      "model": "QLXD4",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 151,
+      "weightKG": 0.777,
+      "powerW": 5,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 12 V",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://online.videopro.com.au/content/8/d/f/f/8dff0344d3d7c9cb7f209e73ac681d8026950ab0_Shure_QLXD_User_Guide.pdf",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt."
+    },
+    {
+      "id": "shure.slxd4",
+      "manufacturer": "Shure",
+      "model": "SLXD4",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 152,
+      "weightKG": 0.816,
+      "powerW": 9,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 15 V",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://fullcompass.com/common/files/89942-SLXDUserGuide.pdf",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt."
+    },
+    {
+      "id": "shure.slxd4d",
+      "manufacturer": "Shure",
+      "model": "SLXD4D",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 152,
+      "weightKG": 1.451,
+      "powerW": 9,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 2
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 15 V",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://fullcompass.com/common/files/89942-SLXDUserGuide.pdf",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt. Gehäuse 393 mm breit, mit Rackwinkeln 19 Zoll."
+    },
+    {
+      "id": "shure.blx4r",
+      "manufacturer": "Shure",
+      "model": "BLX4R",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 163,
+      "weightKG": 1.0,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": false,
+      "source": "https://www.thomannmusic.com/shure_blx4r_s8.htm",
+      "notes": "Maße und Gewicht vom Händler, nicht vom Hersteller."
+    },
+    {
+      "id": "shure.p3tr",
+      "manufacturer": "Shure",
+      "model": "PSM300 P3TR",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "rearConnectors": [
+        {
+          "type": "XLR/Klinke",
+          "label": "Audio In",
+          "count": 2
+        },
+        {
+          "type": "Klinke",
+          "label": "Loop Out",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 1
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": false,
+      "notes": "Werte noch nicht mit dem Datenblatt abgeglichen."
+    },
+    {
+      "id": "shure.p9t",
+      "manufacturer": "Shure",
+      "model": "PSM900 P9T",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 166,
+      "weightKG": 0.85,
+      "rearConnectors": [
+        {
+          "type": "XLR/Klinke",
+          "label": "Audio In",
+          "count": 2
+        },
+        {
+          "type": "Klinke",
+          "label": "Loop Out",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://www.shure.de/productdocumentsfiles/default/products/brochures/psm1000-psm900brochure-a0dcd41b8593d4cee7776b9ca17b488d.pdf",
+      "notes": "Stromaufnahme 415 mA typisch."
     },
     {
       "id": "shure.p10t",
@@ -52,13 +594,143 @@
       "model": "PSM1000 P10T",
       "category": "audio",
       "heightUnits": 1,
+      "width": "full",
+      "depthMM": 363,
+      "weightKG": 4.7,
+      "rearConnectors": [
+        {
+          "type": "XLR/Klinke",
+          "label": "Audio In",
+          "count": 4
+        },
+        {
+          "type": "Klinke",
+          "label": "Loop Out",
+          "count": 4
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz Thru",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://www.shure.de/productdocumentsfiles/default/products/brochures/psm1000-psm900brochure-a0dcd41b8593d4cee7776b9ca17b488d.pdf",
+      "notes": "Stromaufnahme max. 0,5 A."
+    },
+    {
+      "id": "shure.ua844swb",
+      "manufacturer": "Shure",
+      "model": "UA844+SWB Antennenverteiler",
+      "category": "audio",
+      "heightUnits": 1,
       "width": "half",
       "rearConnectors": [
-        { "type": "XLR/Klinke", "label": "Audio In", "count": 2 },
-        { "type": "BNC", "label": "Antenne", "count": 1 },
-        { "type": "RJ45", "label": "Netzwerk", "count": 1 }
+        {
+          "type": "BNC",
+          "label": "Antenne In",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne Out",
+          "count": 8
+        },
+        {
+          "type": "BNC",
+          "label": "Cascade",
+          "count": 2
+        },
+        {
+          "type": "DC",
+          "label": "Strom Out",
+          "count": 5
+        }
       ],
-      "frontColor": "#1C1C1E"
+      "frontColor": "#1C1C1E",
+      "verified": false,
+      "notes": "Werte noch nicht mit dem Datenblatt abgeglichen."
+    },
+    {
+      "id": "shure.ua845uwb",
+      "manufacturer": "Shure",
+      "model": "UA845UWB Antennenverteiler",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "rearConnectors": [
+        {
+          "type": "BNC",
+          "label": "Antenne In",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne Out",
+          "count": 8
+        },
+        {
+          "type": "BNC",
+          "label": "Cascade",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": false,
+      "source": "https://www.shure.com/en-US/products/accessories/ua845uwb",
+      "notes": "Herstellerseite nennt keine Maße."
+    },
+    {
+      "id": "shure.scm820",
+      "manufacturer": "Shure",
+      "model": "SCM820 IntelliMix",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 289,
+      "weightKG": 5.5,
+      "rearConnectors": [
+        {
+          "type": "DB25",
+          "label": "Audio I/O",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1C1C1E",
+      "verified": true,
+      "source": "https://manualmachine.com/shure/scm820/6486972-specification-sheet",
+      "notes": "Netzteil 1 A bei 100–240 V."
     }
   ]
 }

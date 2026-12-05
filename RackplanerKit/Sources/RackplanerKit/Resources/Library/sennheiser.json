@@ -9,12 +9,76 @@
       "category": "audio",
       "heightUnits": 1,
       "width": "half",
+      "depthMM": 206,
+      "weightKG": 1.0,
+      "powerW": 12,
       "rearConnectors": [
-        { "type": "XLR", "label": "Audio Out", "count": 2 },
-        { "type": "BNC", "label": "Antenne", "count": 2 },
-        { "type": "RJ45", "label": "Netzwerk", "count": 1 }
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 2
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk / PoE",
+          "count": 1
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 12 V",
+          "count": 1
+        }
       ],
-      "frontColor": "#2C2C2E"
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/ew-d/specifications-ew-dx-em2.html",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt. Max. 1 A bei 12 V."
+    },
+    {
+      "id": "sennheiser.ewdx-em2-dante",
+      "manufacturer": "Sennheiser",
+      "model": "EW-DX EM 2 Dante",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 169,
+      "weightKG": 1.0,
+      "powerW": 12,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Dante / Netzwerk",
+          "count": 3
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 12 V",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/ew-d/specifications-ew-dx-em2-dante.html"
     },
     {
       "id": "sennheiser.ewdx-em4-dante",
@@ -23,12 +87,599 @@
       "category": "audio",
       "heightUnits": 1,
       "width": "full",
+      "depthMM": 373,
+      "weightKG": 4.56,
+      "powerW": 37,
       "rearConnectors": [
-        { "type": "XLR", "label": "Audio Out", "count": 4 },
-        { "type": "BNC", "label": "Antenne", "count": 2 },
-        { "type": "RJ45", "label": "Dante / Netzwerk", "count": 2 }
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 4
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "RF Cascade",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Dante / Netzwerk",
+          "count": 3
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
       ],
-      "frontColor": "#2C2C2E"
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/ew-d/specifications-ew-dx-em4-dante.html"
+    },
+    {
+      "id": "sennheiser.ewd-em",
+      "manufacturer": "Sennheiser",
+      "model": "EW-D EM",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 189,
+      "weightKG": 1.0,
+      "powerW": 4,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 12 V",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/ew-d/specifications-ew-d-em.html",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt."
+    },
+    {
+      "id": "sennheiser.ewd-asa",
+      "manufacturer": "Sennheiser",
+      "model": "EW-D ASA Antennensplitter",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 168,
+      "weightKG": 1.1,
+      "powerW": 3,
+      "rearConnectors": [
+        {
+          "type": "BNC",
+          "label": "Antenne In",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne Out",
+          "count": 8
+        },
+        {
+          "type": "BNC",
+          "label": "Cascade",
+          "count": 2
+        },
+        {
+          "type": "DC",
+          "label": "Strom Out",
+          "count": 4
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 12 V",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/ew-d/specifications-ew-d-asa.html",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt. Mit 4 Empfängern bis 3 A."
+    },
+    {
+      "id": "sennheiser.em100g4",
+      "manufacturer": "Sennheiser",
+      "model": "EM 100 G4",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 190,
+      "weightKG": 0.98,
+      "powerW": 4,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 12 V",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/ew-g4/specifications-em100g4.html",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt."
+    },
+    {
+      "id": "sennheiser.em300-500g4",
+      "manufacturer": "Sennheiser",
+      "model": "EM 300-500 G4",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 202,
+      "weightKG": 0.98,
+      "powerW": 4,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 12 V",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/ew-g4/specifications-em300-500g4.html",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt."
+    },
+    {
+      "id": "sennheiser.sr-iem-g4",
+      "manufacturer": "Sennheiser",
+      "model": "SR IEM G4",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 202,
+      "weightKG": 0.98,
+      "powerW": 4,
+      "rearConnectors": [
+        {
+          "type": "XLR/Klinke",
+          "label": "Audio In",
+          "count": 2
+        },
+        {
+          "type": "Klinke",
+          "label": "Loop Out",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil 12 V",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://www.sennheiser.com/globalassets/digizuite/41537-en-sp_1130_v2.0_sr_iem_g4_product_specification_en.pdf",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt."
+    },
+    {
+      "id": "sennheiser.asa214",
+      "manufacturer": "Sennheiser",
+      "model": "ASA 214 Antennensplitter",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 168,
+      "weightKG": 1.09,
+      "powerW": 3,
+      "rearConnectors": [
+        {
+          "type": "BNC",
+          "label": "Antenne In",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne Out",
+          "count": 8
+        },
+        {
+          "type": "DC",
+          "label": "Strom Out",
+          "count": 4
+        },
+        {
+          "type": "DC",
+          "label": "Netzteil",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/ew-g4/specifications-asa214.html",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt. Mit 4 Empfängern bis 2 A."
+    },
+    {
+      "id": "sennheiser.em6000",
+      "manufacturer": "Sennheiser",
+      "model": "EM 6000",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 373,
+      "weightKG": 5.2,
+      "powerW": 35,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out analog",
+          "count": 2
+        },
+        {
+          "type": "Klinke",
+          "label": "Audio Out",
+          "count": 2
+        },
+        {
+          "type": "XLR",
+          "label": "AES3",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "RF Cascade",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/digital-6000/digital-6000/specs-em6000.html"
+    },
+    {
+      "id": "sennheiser.em6000-dante",
+      "manufacturer": "Sennheiser",
+      "model": "EM 6000 Dante",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 373,
+      "weightKG": 5.2,
+      "powerW": 35,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Audio Out analog",
+          "count": 2
+        },
+        {
+          "type": "XLR",
+          "label": "AES3",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "RF Cascade",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Dante / Netzwerk",
+          "count": 3
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": false,
+      "source": "https://sennheiser.com/en-us/catalog/products/wireless-systems/em-6000/em-6000-dante-508475",
+      "notes": "Werte vom EM 6000 übernommen, Dante-Version noch abgleichen."
+    },
+    {
+      "id": "sennheiser.l6000",
+      "manufacturer": "Sennheiser",
+      "model": "L 6000 Ladegerät",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 373,
+      "weightKG": 5.1,
+      "powerW": 85,
+      "rearConnectors": [
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://sennheiser.com/globalassets/digizuite/41651-en-l_6000_product_specification_v2.4_en.pdf"
+    },
+    {
+      "id": "sennheiser.em9046",
+      "manufacturer": "Sennheiser",
+      "model": "EM 9046",
+      "category": "audio",
+      "heightUnits": 4,
+      "width": "full",
+      "depthMM": 449,
+      "weightKG": 17.0,
+      "powerW": 250,
+      "rearConnectors": [
+        {
+          "type": "BNC",
+          "label": "Antenne / Cascade",
+          "count": 4
+        },
+        {
+          "type": "XLR",
+          "label": "Audio Out (je nach Modul)",
+          "count": 8
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://www.sennheiser.com/en-ie/catalog/products/wireless-systems/em-9046/em-9046-su-502513",
+      "notes": "Breite mit Griffen 496 mm. Anschlüsse hängen von den Ausgangsmodulen ab."
+    },
+    {
+      "id": "sennheiser.sr2050-iem",
+      "manufacturer": "Sennheiser",
+      "model": "SR 2050 IEM",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 217,
+      "weightKG": 2.7,
+      "powerW": 20,
+      "rearConnectors": [
+        {
+          "type": "XLR/Klinke",
+          "label": "Audio In",
+          "count": 4
+        },
+        {
+          "type": "Klinke",
+          "label": "Loop Out",
+          "count": 4
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://www.sennheiser.com/globalassets/digizuite/41740-en-sp_1266_v2.0_sr_2050_iem_product_specification_en.pdf",
+      "notes": "Leistung aus der angegebenen Stromaufnahme geschätzt."
+    },
+    {
+      "id": "sennheiser.ac3200-ii",
+      "manufacturer": "Sennheiser",
+      "model": "AC 3200-II Antennenkombinierer",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "powerW": 90,
+      "rearConnectors": [
+        {
+          "type": "BNC",
+          "label": "Sender In",
+          "count": 8
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne Out",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": false,
+      "source": "https://www.sennheiser.com/en-fi/catalog/products/wireless-systems/ac-3200-ii/ac-3200-ii-505497",
+      "notes": "Leistung von der Herstellerseite, Maße noch nicht abgeglichen."
+    },
+    {
+      "id": "sennheiser.asa3000",
+      "manufacturer": "Sennheiser",
+      "model": "ASA 3000 Antennensplitter",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "rearConnectors": [
+        {
+          "type": "BNC",
+          "label": "Antenne In",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Antenne Out",
+          "count": 16
+        },
+        {
+          "type": "BNC",
+          "label": "Cascade",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": false,
+      "notes": "Werte noch nicht mit dem Datenblatt abgeglichen."
+    },
+    {
+      "id": "sennheiser.spectera-base-station",
+      "manufacturer": "Sennheiser",
+      "model": "Spectera Base Station",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 373,
+      "weightKG": 6.3,
+      "powerW": 70,
+      "rearConnectors": [
+        {
+          "type": "RJ45",
+          "label": "Dante",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Antenne (PoE)",
+          "count": 4
+        },
+        {
+          "type": "RJ45",
+          "label": "Control",
+          "count": 1
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "SFP+",
+          "label": "Cascade",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#2C2C2E",
+      "verified": true,
+      "source": "https://docs.cloud.sennheiser.com/en-us/spectera-solution/spectera/spec-base-station.html",
+      "notes": "Zwei interne, redundante Netzteile. Zwei Steckplätze für MADI-Karten."
     }
   ]
 }
