@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Blackmagic Design",
+  "devices": [
+    {
+      "id": "blackmagic.atem-1me-constellation-hd",
+      "manufacturer": "Blackmagic Design",
+      "model": "ATEM 1 M/E Constellation HD",
+      "category": "video",
+      "heightUnits": 1,
+      "width": "full",
+      "rearConnectors": [
+        { "type": "BNC", "label": "SDI In", "count": 10 },
+        { "type": "BNC", "label": "SDI Out", "count": 6 },
+        { "type": "RJ45", "label": "Netzwerk", "count": 1 },
+        { "type": "IEC", "label": "Netz", "count": 1 }
+      ],
+      "frontColor": "#1C1C1E"
+    }
+  ]
+}

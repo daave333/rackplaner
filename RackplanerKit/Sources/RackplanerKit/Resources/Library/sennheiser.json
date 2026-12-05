@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Sennheiser",
+  "devices": [
+    {
+      "id": "sennheiser.ewdx-em2",
+      "manufacturer": "Sennheiser",
+      "model": "EW-DX EM 2",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "rearConnectors": [
+        { "type": "XLR", "label": "Audio Out", "count": 2 },
+        { "type": "BNC", "label": "Antenne", "count": 2 },
+        { "type": "RJ45", "label": "Netzwerk", "count": 1 }
+      ],
+      "frontColor": "#2C2C2E"
+    },
+    {
+      "id": "sennheiser.ewdx-em4-dante",
+      "manufacturer": "Sennheiser",
+      "model": "EW-DX EM 4 Dante",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "rearConnectors": [
+        { "type": "XLR", "label": "Audio Out", "count": 4 },
+        { "type": "BNC", "label": "Antenne", "count": 2 },
+        { "type": "RJ45", "label": "Dante / Netzwerk", "count": 2 }
+      ],
+      "frontColor": "#2C2C2E"
+    }
+  ]
+}

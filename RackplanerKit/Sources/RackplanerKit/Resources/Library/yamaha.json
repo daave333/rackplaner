@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Yamaha",
+  "devices": [
+    {
+      "id": "yamaha.rio1608-d2",
+      "manufacturer": "Yamaha",
+      "model": "Rio1608-D2",
+      "category": "audio",
+      "heightUnits": 3,
+      "width": "full",
+      "rearConnectors": [
+        { "type": "RJ45", "label": "Dante Primär/Sekundär", "count": 2 },
+        { "type": "IEC", "label": "Netz", "count": 1 }
+      ],
+      "frontColor": "#3A3A3C"
+    },
+    {
+      "id": "yamaha.rio3224-d2",
+      "manufacturer": "Yamaha",
+      "model": "Rio3224-D2",
+      "category": "audio",
+      "heightUnits": 4,
+      "width": "full",
+      "rearConnectors": [
+        { "type": "RJ45", "label": "Dante Primär/Sekundär", "count": 2 },
+        { "type": "IEC", "label": "Netz", "count": 2 }
+      ],
+      "frontColor": "#3A3A3C"
+    }
+  ]
+}

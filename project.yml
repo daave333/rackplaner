@@ -1,0 +1,54 @@
+# Xcode-Projekt wird mit XcodeGen erzeugt:  brew install xcodegen && xcodegen generate
+name: Rackplaner
+options:
+  bundleIdPrefix: de.rackplaner
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+packages:
+  RackplanerKit:
+    path: RackplanerKit
+targets:
+  Rackplaner:
+    type: application
+    platform: macOS
+    sources:
+      - App/Rackplaner
+    dependencies:
+      - package: RackplanerKit
+    scheme:
+      testTargets: []
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.rackplaner.app
+        PRODUCT_NAME: Rackplaner
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: App/Rackplaner/Info.plist
+      properties:
+        CFBundleDisplayName: Rackplaner
+        LSApplicationCategoryType: public.app-category.productivity
+        NSHumanReadableCopyright: ""
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Rackplan-Projekt
+            CFBundleTypeRole: Editor
+            LSHandlerRank: Owner
+            LSItemContentTypes:
+              - de.rackplaner.rackplan
+        UTExportedTypeDeclarations:
+          - UTTypeIdentifier: de.rackplaner.rackplan
+            UTTypeDescription: Rackplan-Projekt
+            UTTypeConformsTo:
+              - public.data
+              - public.content
+            UTTypeTagSpecification:
+              public.filename-extension:
+                - rackplan
+              public.mime-type:
+                - application/x-rackplan+json

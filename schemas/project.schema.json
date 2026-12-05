@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/daave333/rackplaner/schemas/project.schema.json",
+  "title": "Rackplaner Projektdatei (.rackplan)",
+  "type": "object",
+  "required": ["formatVersion", "info", "racks"],
+  "properties": {
+    "formatVersion": { "type": "integer", "minimum": 1 },
+    "info": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string" },
+        "event": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "author": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "racks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "heightUnits", "kind", "devices"],
+        "properties": {
+          "id": { "type": "string", "format": "uuid" },
+          "name": { "type": "string" },
+          "heightUnits": { "type": "integer", "minimum": 1 },
+          "depthMM": { "type": "integer", "minimum": 0 },
+          "kind": { "enum": ["flightcase", "cabinet", "openFrame"] },
+          "devices": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "spec", "position", "side"],
+              "properties": {
+                "id": { "type": "string", "format": "uuid" },
+                "spec": { "$ref": "library.schema.json#/$defs/device" },
+                "position": { "type": "integer", "minimum": 1 },
+                "side": { "enum": ["front", "rear"] },
+                "label": { "type": "string" },
+                "notes": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

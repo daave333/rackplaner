@@ -1,0 +1,64 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Shure",
+  "devices": [
+    {
+      "id": "shure.ulxd4",
+      "manufacturer": "Shure",
+      "model": "ULXD4",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "rearConnectors": [
+        { "type": "XLR", "label": "Audio Out", "count": 1 },
+        { "type": "BNC", "label": "Antenne", "count": 2 },
+        { "type": "RJ45", "label": "Netzwerk", "count": 1 }
+      ],
+      "frontColor": "#1C1C1E"
+    },
+    {
+      "id": "shure.ulxd4q",
+      "manufacturer": "Shure",
+      "model": "ULXD4Q",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "rearConnectors": [
+        { "type": "XLR", "label": "Audio Out", "count": 4 },
+        { "type": "BNC", "label": "Antenne", "count": 2 },
+        { "type": "RJ45", "label": "Dante / Netzwerk", "count": 2 },
+        { "type": "IEC", "label": "Netz", "count": 1 }
+      ],
+      "frontColor": "#1C1C1E"
+    },
+    {
+      "id": "shure.ad4q",
+      "manufacturer": "Shure",
+      "model": "AD4Q",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "rearConnectors": [
+        { "type": "XLR", "label": "Audio Out", "count": 4 },
+        { "type": "BNC", "label": "Antenne", "count": 2 },
+        { "type": "RJ45", "label": "Dante / Netzwerk", "count": 2 },
+        { "type": "IEC", "label": "Netz", "count": 1 }
+      ],
+      "frontColor": "#1C1C1E"
+    },
+    {
+      "id": "shure.p10t",
+      "manufacturer": "Shure",
+      "model": "PSM1000 P10T",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "rearConnectors": [
+        { "type": "XLR/Klinke", "label": "Audio In", "count": 2 },
+        { "type": "BNC", "label": "Antenne", "count": 1 },
+        { "type": "RJ45", "label": "Netzwerk", "count": 1 }
+      ],
+      "frontColor": "#1C1C1E"
+    }
+  ]
+}
