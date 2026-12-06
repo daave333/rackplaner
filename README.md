@@ -45,10 +45,23 @@ einem Mac mit älterer Bibliothek korrekt öffnet. Das Feld `formatVersion` erla
 **Gerätebibliothek**: eine JSON-Datei pro Hersteller unter
 `RackplanerKit/Sources/RackplanerKit/Resources/Library/` (siehe `schemas/library.schema.json`).
 Neue Hersteller: einfach eine Datei ergänzen, die Tests prüfen eindeutige IDs und gültige Werte.
-Geräte mit `"verified": false` sind Beispieldaten, deren Maße noch mit dem Datenblatt abgeglichen werden müssen.
+
+- `"verified": true`: Höhe, Tiefe und Gewicht stammen aus Herstellerunterlagen (Datenblatt, Bedienungsanleitung,
+  Maßblatt). Die Unterlage steht in `source`. Höheneinheiten, die nur aus der Gehäusehöhe abgeleitet sind, stehen in `notes`.
+- `"verified": false`: Werte fehlen teilweise oder stammen nicht vom Hersteller (z. B. Händlerseite). `notes` sagt, was noch zu prüfen ist.
+- `powerW` ist die maximale Leistungsaufnahme. Wo der Hersteller nur einen Strom angibt, ist die Leistung daraus geschätzt (steht in `notes`).
+
+Für den Prototyp enthält die Bibliothek die rackfähigen Geräte von Sennheiser, Shure und Allen & Heath
+(Funkempfänger, In-Ear-Sender, Antennenverteiler, Ladegeräte, dLive-MixRacks, Expander, AHM).
 
 ## Stand
 
-Grundgerüst: Projekte anlegen, öffnen und speichern, Racks hinzufügen, Geräte aus der Bibliothek
-suchen und einbauen, Vorder- und Rückansicht. Als Nächstes (Prototyp): Drag and Drop, Geräte
-verschieben und entfernen, Rack-Eigenschaften, PDF-Export.
+Prototyp:
+
+- Geräte aus der Bibliothek per Drag and Drop in die Vorder- oder Rückansicht ziehen (oder mit + einbauen)
+- Geräte verschieben (auch zwischen Racks und Seiten), per Kontextmenü umdrehen oder entfernen (⌘⌫)
+- Geräte mit halber oder Drittel-Breite sitzen nebeneinander
+- Rack-Eigenschaften im Inspektor rechts: Name, Bauform, Höhe, Einbautiefe, Leergewicht des Cases, maximale Zuladung
+- Summen für belegte HE, Gewicht und Leistung (mit Strom bei 230 V)
+- Warnungen: Gerät zu tief, überlappend, außerhalb des Racks, Zuladung oder 16 A überschritten, fehlende oder ungeprüfte Daten
+- PDF-Export (A4 quer): je Rack eine Seite mit Vorder- und Rückansicht, Geräteliste, Summen und Warnungen

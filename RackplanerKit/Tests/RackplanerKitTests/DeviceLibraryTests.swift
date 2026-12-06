@@ -24,4 +24,27 @@ final class DeviceLibraryTests: XCTestCase {
         XCTAssertTrue(library.search("", category: .video).allSatisfy { $0.category == .video })
         XCTAssertTrue(library.search("", manufacturer: "Yamaha").allSatisfy { $0.manufacturer == "Yamaha" })
     }
+
+    func testPrototypeManufacturersArePresent() throws {
+        let library = try DeviceLibrary.loadBundled()
+        for manufacturer in ["Sennheiser", "Shure", "Allen & Heath"] {
+            XCTAssertGreaterThanOrEqual(library.search("", manufacturer: manufacturer).count, 15, manufacturer)
+        }
+        XCTAssertFalse(library.search("dlive dm48").isEmpty)
+        XCTAssertFalse(library.search("allen heath").isEmpty, "Suche ohne & findet Allen & Heath")
+    }
+
+    /// Geprüfte Geräte müssen Quelle, Tiefe und Gewicht haben, ungeprüfte einen Hinweis oder eine Quelle.
+    func testVerifiedDevicesHaveSourceAndData() throws {
+        let library = try DeviceLibrary.loadBundled()
+        for device in library.devices where device.manufacturer != "Generisch" {
+            if device.verified {
+                XCTAssertNotNil(device.source, "\(device.id): Quelle fehlt")
+                XCTAssertNotNil(device.depthMM, "\(device.id): Tiefe fehlt")
+                XCTAssertNotNil(device.weightKG, "\(device.id): Gewicht fehlt")
+            }
+            if let weight = device.weightKG { XCTAssertLessThan(weight, 100, device.id) }
+            if let source = device.source { XCTAssertTrue(source.hasPrefix("https://"), device.id) }
+        }
+    }
 }

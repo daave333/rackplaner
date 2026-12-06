@@ -1,0 +1,898 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Allen & Heath",
+  "devices": [
+    {
+      "id": "allen-heath.dlive-dm0",
+      "manufacturer": "Allen & Heath",
+      "model": "dLive DM0 MixRack",
+      "category": "audio",
+      "heightUnits": 4,
+      "width": "full",
+      "depthMM": 355,
+      "weightKG": 12.0,
+      "powerW": 180,
+      "rearConnectors": [
+        {
+          "type": "etherCON",
+          "label": "gigaACE",
+          "count": 2
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 4
+        },
+        {
+          "type": "etherCON",
+          "label": "ME",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz (redundant)",
+          "count": 2
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://goknight.com/content/documentation/DLIVE%20DM0%20Spec%20Sheet.pdf",
+      "notes": "Höhe 176 mm, daraus 4 HE abgeleitet. 90 W max. je Netzteil."
+    },
+    {
+      "id": "allen-heath.dlive-dm32",
+      "manufacturer": "Allen & Heath",
+      "model": "dLive DM32 MixRack",
+      "category": "audio",
+      "heightUnits": 7,
+      "width": "full",
+      "depthMM": 313,
+      "weightKG": 15.0,
+      "powerW": 300,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 32
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 16
+        },
+        {
+          "type": "etherCON",
+          "label": "gigaACE",
+          "count": 2
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 4
+        },
+        {
+          "type": "etherCON",
+          "label": "ME",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz (redundant)",
+          "count": 2
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.fullcompass.com/common/files/37727-DM32DataSheet.pdf",
+      "notes": "Höhe 325 mm, daraus 7 HE abgeleitet. 300 W ist die Nennleistung des Netzteils."
+    },
+    {
+      "id": "allen-heath.dlive-dm48",
+      "manufacturer": "Allen & Heath",
+      "model": "dLive DM48 MixRack",
+      "category": "audio",
+      "heightUnits": 8,
+      "width": "full",
+      "depthMM": 313,
+      "weightKG": 17.5,
+      "powerW": 300,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 48
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 24
+        },
+        {
+          "type": "etherCON",
+          "label": "gigaACE",
+          "count": 2
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 4
+        },
+        {
+          "type": "etherCON",
+          "label": "ME",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz (redundant)",
+          "count": 2
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://fullcompass.com/prod/502913-allen-heath-dlive-dm48-s-class-mixrack-with-48-inputs-and-24-outputs",
+      "notes": "Höhe 369 mm, daraus 8 HE abgeleitet. 300 W ist die Nennleistung des Netzteils."
+    },
+    {
+      "id": "allen-heath.dlive-dm64",
+      "manufacturer": "Allen & Heath",
+      "model": "dLive DM64 MixRack",
+      "category": "audio",
+      "heightUnits": 10,
+      "width": "full",
+      "depthMM": 313,
+      "weightKG": 21.0,
+      "powerW": 300,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 64
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 32
+        },
+        {
+          "type": "etherCON",
+          "label": "gigaACE",
+          "count": 2
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 4
+        },
+        {
+          "type": "etherCON",
+          "label": "ME",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz (redundant)",
+          "count": 2
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.allen-heath.com/content/uploads/2023/07/Weights-Measures-dLIVE-DM64.pdf",
+      "notes": "Höhe 458 mm, daraus 10 HE abgeleitet. 300 W ist die Nennleistung des Netzteils."
+    },
+    {
+      "id": "allen-heath.dlive-cdm32",
+      "manufacturer": "Allen & Heath",
+      "model": "dLive CDM32 MixRack",
+      "category": "audio",
+      "heightUnits": 5,
+      "width": "full",
+      "depthMM": 309,
+      "weightKG": 10.0,
+      "powerW": 175,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 32
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 16
+        },
+        {
+          "type": "etherCON",
+          "label": "gigaACE",
+          "count": 1
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 2
+        },
+        {
+          "type": "etherCON",
+          "label": "ME",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://goknight.com/content/documentation/CDM32%20Spec%20Sheet.pdf",
+      "notes": "Typenschild nennt 70 W, technische Daten 175 W max."
+    },
+    {
+      "id": "allen-heath.dlive-cdm48",
+      "manufacturer": "Allen & Heath",
+      "model": "dLive CDM48 MixRack",
+      "category": "audio",
+      "heightUnits": 7,
+      "width": "full",
+      "depthMM": 309,
+      "weightKG": 12.0,
+      "powerW": 175,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 48
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 24
+        },
+        {
+          "type": "etherCON",
+          "label": "gigaACE",
+          "count": 1
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 2
+        },
+        {
+          "type": "etherCON",
+          "label": "ME",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.allen-heath.com/content/uploads/2023/07/CDM48-Datasheet-1-1.pdf",
+      "notes": "Typenschild nennt 88 W, technische Daten 175 W max."
+    },
+    {
+      "id": "allen-heath.dlive-cdm64",
+      "manufacturer": "Allen & Heath",
+      "model": "dLive CDM64 MixRack",
+      "category": "audio",
+      "heightUnits": 8,
+      "width": "full",
+      "depthMM": 309,
+      "weightKG": 13.5,
+      "powerW": 175,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 64
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 32
+        },
+        {
+          "type": "etherCON",
+          "label": "gigaACE",
+          "count": 1
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 2
+        },
+        {
+          "type": "etherCON",
+          "label": "ME",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 2
+        },
+        {
+          "type": "BNC",
+          "label": "Wordclock",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.la-bs.com/objetsmultimedia/42866/FR/DLIVE-CDM64_ALLEN---HEATH_dt.pdf",
+      "notes": "Typenschild nennt 108 W, technische Daten 175 W max."
+    },
+    {
+      "id": "allen-heath.dx32",
+      "manufacturer": "Allen & Heath",
+      "model": "DX32 Expander",
+      "category": "audio",
+      "heightUnits": 4,
+      "width": "full",
+      "depthMM": 290,
+      "weightKG": 10.5,
+      "powerW": 250,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "I/O (je nach Modul)",
+          "count": 32
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/DX32-Datasheet-2.pdf",
+      "notes": "Höhe 177 mm, daraus 4 HE abgeleitet. Bestückung mit 4 Modulen à 8 Kanälen."
+    },
+    {
+      "id": "allen-heath.dx168",
+      "manufacturer": "Allen & Heath",
+      "model": "DX168 Expander",
+      "category": "audio",
+      "heightUnits": 4,
+      "width": "full",
+      "depthMM": 185,
+      "weightKG": 4.6,
+      "powerW": 20,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 16
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 8
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": false,
+      "source": "https://www.adorama.com/col/productManuals/AHDLIVEDX168.pdf",
+      "notes": "Maße und Gewicht aus dem Datenblatt; HE mit Rackkit AB1608-RK19 noch prüfen."
+    },
+    {
+      "id": "allen-heath.dx012",
+      "manufacturer": "Allen & Heath",
+      "model": "DX012 Expander",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 215,
+      "weightKG": 2.95,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 12
+        },
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/DX012-Weights-and-Dims.pdf"
+    },
+    {
+      "id": "allen-heath.dx-hub",
+      "manufacturer": "Allen & Heath",
+      "model": "DX Hub",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "half",
+      "depthMM": 203,
+      "weightKG": 1.2,
+      "rearConnectors": [
+        {
+          "type": "etherCON",
+          "label": "DX Link",
+          "count": 4
+        },
+        {
+          "type": "etherCON",
+          "label": "Host",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/DX-Hub-Weights-and-Dims.pdf",
+      "notes": "171 mm breit, braucht ein Rackfach."
+    },
+    {
+      "id": "allen-heath.gx4816",
+      "manufacturer": "Allen & Heath",
+      "model": "GX4816 Expander",
+      "category": "audio",
+      "heightUnits": 5,
+      "width": "full",
+      "depthMM": 255,
+      "weightKG": 8.0,
+      "powerW": 80,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 48
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 16
+        },
+        {
+          "type": "etherCON",
+          "label": "gigaACE",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://media.musson.com/mti/docs/g/x/gx4816-datasheet.pdf",
+      "notes": "Höhe 229,5 mm, daraus 5 HE abgeleitet."
+    },
+    {
+      "id": "allen-heath.dt168",
+      "manufacturer": "Allen & Heath",
+      "model": "DT168 Dante Expander",
+      "category": "audio",
+      "heightUnits": 4,
+      "width": "full",
+      "depthMM": 189,
+      "weightKG": 4.75,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 16
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 8
+        },
+        {
+          "type": "etherCON",
+          "label": "Dante",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": false,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/DT168-Weights-and-Dims.pdf",
+      "notes": "Maße und Gewicht vom Hersteller; HE mit Rackkit noch prüfen."
+    },
+    {
+      "id": "allen-heath.ar2412",
+      "manufacturer": "Allen & Heath",
+      "model": "AR2412 AudioRack",
+      "category": "audio",
+      "heightUnits": 3,
+      "width": "full",
+      "depthMM": 220,
+      "weightKG": 5.0,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 24
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 12
+        },
+        {
+          "type": "etherCON",
+          "label": "dSNAKE / Expander",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": false,
+      "source": "https://www.thomann.co.uk/allen_heath_ar2412.htm",
+      "notes": "Maße und Gewicht vom Händler, nicht vom Hersteller."
+    },
+    {
+      "id": "allen-heath.ar84",
+      "manufacturer": "Allen & Heath",
+      "model": "AR84 AudioRack",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "powerW": 20,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 8
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 4
+        },
+        {
+          "type": "etherCON",
+          "label": "dSNAKE",
+          "count": 2
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": false,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/AR84-Technical-Datasheet.pdf",
+      "notes": "1 HE und Leistung laut Datenblatt; Tiefe und Gewicht fehlen noch."
+    },
+    {
+      "id": "allen-heath.ahm-64",
+      "manufacturer": "Allen & Heath",
+      "model": "AHM-64",
+      "category": "audio",
+      "heightUnits": 2,
+      "width": "full",
+      "depthMM": 364,
+      "weightKG": 7.0,
+      "rearConnectors": [
+        {
+          "type": "etherCON",
+          "label": "I/O Port",
+          "count": 1
+        },
+        {
+          "type": "etherCON",
+          "label": "Expander",
+          "count": 2
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/AHM-64-Weights-and-Measures.pdf",
+      "notes": "Höhe 91 mm, daraus 2 HE abgeleitet."
+    },
+    {
+      "id": "allen-heath.ahm-32",
+      "manufacturer": "Allen & Heath",
+      "model": "AHM-32",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 270,
+      "weightKG": 4.0,
+      "rearConnectors": [
+        {
+          "type": "Euroblock",
+          "label": "Mic/Line In",
+          "count": 12
+        },
+        {
+          "type": "Euroblock",
+          "label": "Line Out",
+          "count": 12
+        },
+        {
+          "type": "etherCON",
+          "label": "Expander",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/WEIGHTS-DIMS-AHM-32.pdf"
+    },
+    {
+      "id": "allen-heath.ahm-16",
+      "manufacturer": "Allen & Heath",
+      "model": "AHM-16",
+      "category": "audio",
+      "heightUnits": 1,
+      "width": "full",
+      "depthMM": 270,
+      "weightKG": 3.8,
+      "rearConnectors": [
+        {
+          "type": "Euroblock",
+          "label": "Mic/Line In",
+          "count": 8
+        },
+        {
+          "type": "Euroblock",
+          "label": "Line Out",
+          "count": 8
+        },
+        {
+          "type": "etherCON",
+          "label": "Expander",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/WEIGHTS-DIMS-AHM-16.pdf"
+    },
+    {
+      "id": "allen-heath.me-u",
+      "manufacturer": "Allen & Heath",
+      "model": "ME-U Hub",
+      "category": "audio",
+      "heightUnits": 2,
+      "width": "full",
+      "depthMM": 253,
+      "weightKG": 4.6,
+      "powerW": 250,
+      "rearConnectors": [
+        {
+          "type": "etherCON",
+          "label": "ME Out (PoE)",
+          "count": 10
+        },
+        {
+          "type": "etherCON",
+          "label": "ME In",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": true,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/ME-U-Datasheet-WEB.pdf"
+    },
+    {
+      "id": "allen-heath.sq5",
+      "manufacturer": "Allen & Heath",
+      "model": "SQ-5 (im Rack)",
+      "category": "audio",
+      "heightUnits": 8,
+      "width": "full",
+      "depthMM": 198,
+      "weightKG": 10.5,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 16
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 12
+        },
+        {
+          "type": "etherCON",
+          "label": "SLink",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": false,
+      "source": "https://www.allen-heath.com/content/uploads/2023/05/Weights-and-Measures-SQ-5.pdf",
+      "notes": "Gewicht vom Hersteller; HE im Rack noch prüfen."
+    },
+    {
+      "id": "allen-heath.qu-pac",
+      "manufacturer": "Allen & Heath",
+      "model": "Qu-Pac (im Rack)",
+      "category": "audio",
+      "heightUnits": 4,
+      "width": "full",
+      "depthMM": 180,
+      "weightKG": 6.6,
+      "rearConnectors": [
+        {
+          "type": "XLR",
+          "label": "Mic/Line In",
+          "count": 16
+        },
+        {
+          "type": "XLR",
+          "label": "Line Out",
+          "count": 12
+        },
+        {
+          "type": "etherCON",
+          "label": "dSNAKE",
+          "count": 1
+        },
+        {
+          "type": "RJ45",
+          "label": "Netzwerk",
+          "count": 1
+        },
+        {
+          "type": "IEC",
+          "label": "Netz",
+          "count": 1
+        }
+      ],
+      "frontColor": "#1E1F24",
+      "verified": false,
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/Qu-Pac-Weights-and-Dimensions.pdf",
+      "notes": "Gewicht vom Hersteller; HE im Rack noch prüfen."
+    }
+  ]
+}
